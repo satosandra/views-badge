@@ -56,12 +56,12 @@ export default {
 			const views = newVisits.toString();
 
 			// Fixed width for "views" label section
-			const leftWidth = 390; // Fixed width for "views" label
+			const leftWidth = 390; 
 
 			// Increase space for digits - use more width per digit
-			const digitWidth = 80; // Increased from 60
-			const rightPadding = 60; // Increased padding
-			const rightWidth = Math.max(150, views.length * digitWidth + rightPadding); // Increased minimum width
+			const digitWidth = 80; 
+			const rightPadding = 60; 
+			const rightWidth = Math.max(150, views.length * digitWidth + rightPadding); 
 
 			const totalWidth = leftWidth + rightWidth;
 
